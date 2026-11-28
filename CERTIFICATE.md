@@ -23,7 +23,15 @@ The paper's own proof and the tabulated terms were not reverified.
 
 ## Guide's independent check
 
-pending
+29 November 2026: the guide read the source himself (arXiv:2503.05416v1 of 7 March 2025, abstract page and HTML full
+text). Theorem 1 reads: "There exist absolute constants alpha > 0 and beta such that for all integers n > 1,
+2^(n^2/16 + alpha n log n) <= |Sub(S_n)| <= 2^(n^2/16 + beta n^(3/2))" (logarithms to the base 2), and the paper says
+just before it: "Pyber conjectured, however, that |Sub(S_n)| = 2^(n^2/16 + o(n^2)). In this paper, we prove a strong
+form of Pyber's conjecture." Sub(S_n) is the set of all subgroups of S_n, which is what A005432 counts (conjugates
+counted as distinct). The live entry (revision #71 of 19 Apr 2026) still says of Pyber: "conjectures lower bound is
+accurate", with c = 2^(1/16), and cites neither the paper nor its authors; the companion A000638 does not either.
+Verdict: the reference is right and is missing from the entry. The paper is a preprint (one version, no journal
+reference on its arXiv page on this date); its proof was not checked by us.
 
 ## Verdict
 

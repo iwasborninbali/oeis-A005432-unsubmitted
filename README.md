@@ -3,7 +3,7 @@
 <!-- oeis-status:begin -->
 **OEIS status: not submitted** (lab registry, 29 Nov 2026).
 
-- [A005432](https://oeis.org/A005432), Roney-Dougal and Tracey, arXiv:2503.05416: **verified** (2026-11-28: certificate complete: Theorem 1 of arXiv:2503.05416 read by the guide; the reference is missing from the entry). Certificate: complete.
+- [A005432](https://oeis.org/A005432), Roney-Dougal and Tracey, arXiv:2503.05416: **verified** (2026-11-29: literature search (LITERATURE-SEARCH.md): known-missing (Roney-Dougal and Tracey, arXiv:2503.05416, Theorem 1); no journal version located). Certificate: complete.
 
 Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->

@@ -1,7 +1,7 @@
 # OEIS A005432: reference for subgroup asymptotics (not yet submitted)
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted** (lab registry, 29 Nov 2026).
+**OEIS status: not submitted** (lab registry, 30 Nov 2026).
 
 - [A005432](https://oeis.org/A005432), Roney-Dougal and Tracey, arXiv:2503.05416: **verified** (2026-11-29: literature search (LITERATURE-SEARCH.md): known-missing (Roney-Dougal and Tracey, arXiv:2503.05416, Theorem 1); no journal version located). Certificate: complete.
 
